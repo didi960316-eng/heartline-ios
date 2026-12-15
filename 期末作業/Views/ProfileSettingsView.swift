@@ -73,7 +73,6 @@ struct ProfileSettingsView: View {
         .onAppear {
             store.userProfile.selectedPalette = .mistTeal
             draftProfile = store.userProfile
-            focusedField = .displayName
         }
     }
 

@@ -277,9 +277,6 @@ struct AddContactView: View {
                 }
             }
         }
-        .onAppear {
-            focusedField = .name
-        }
     }
 
     private func saveContact() {

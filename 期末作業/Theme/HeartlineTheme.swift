@@ -257,13 +257,13 @@ struct HeartlineBrandMark: View {
 
     var body: some View {
         HStack(spacing: 8) {
-            Image(systemName: "heart.fill")
-                .font(.system(size: 15, weight: .semibold))
-                .foregroundStyle(tokens.onPrimary)
+            Image("fire")
+                .resizable()
+                .scaledToFit()
                 .frame(width: 32, height: 32)
                 .background(tokens.primary, in: Circle())
 
-            Text("心語")
+            Text("Bonfire")
                 .font(.system(size: 18, weight: .semibold, design: .serif))
                 .foregroundStyle(tokens.onSurface)
         }

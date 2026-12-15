@@ -97,9 +97,6 @@ struct ChatRoomView: View {
                 }
             }
         }
-        .onAppear {
-            isInputFocused = true
-        }
     }
 
     // MARK: - Header
